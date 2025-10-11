@@ -1,39 +1,22 @@
 🜃 NAVIGATION: [Home](../../../README.md) → [Lore](../../README.md) → [Destiny](../README.md) → [Lore tabs](README.md)
 
-## Pages
+# Lore Tabs Index
 
-- [ActsOfMercy](ActsOfMercy.md)
+This folder contains thematic lore fragments that do not belong to gear or dungeon categories. Tabs here are typically:
 
-- [DuressAndEgress](DuressAndEgress.md)
+- Standalone entries tied to seasonal events, rituals, or philosophical reflections
+- Not part of multi-entry lorebooks
+- Not tied to specific gear or dungeon unlocks
 
-- [GhostsOfTheDeep](GhostsOfTheDeep.md)
+## Tagging Schema
 
-- [Legacy](Legacy.md)
+Each file should include:
 
-- [TheAwokenOfTheReef](TheAwokenOfTheReef.md)
-
-- [TheBookOfSorrows](TheBookOfSorrows.md)
-
-- [TheBookOfTheForgotten](TheBookOfTheForgotten.md)
-
-- [TheBookOfTheUnseen](TheBookOfTheUnseen.md)
-
-- [TheDarkFuture](TheDarkFuture.md)
-
-- [TheForsakenPrince](TheForsakenPrince.md)
-
-- [TheLiar](TheLiar.md)
-
-- [TheOnceShipStealer](TheOnceShipStealer.md)
-
-- [TheSingularExegete](TheSingularExegete.md)
-
-- [TheSymphony](TheSymphony.md)
-
-- [TheWarlockAunor](TheWarlockAunor.md)
-
-- [TheWitchQueen](TheWitchQueen.md)
-
-- [TruthToPower](TruthToPower.md)
-
-- [Unveiling](Unveiling.md)
+```yaml
+status: tab | stub | deprecated
+type: thematic
+source: [Season or Expansion]
+character_focus: [Optional]
+theme: [Optional]
+linked_lorebook: [Optional]
+```

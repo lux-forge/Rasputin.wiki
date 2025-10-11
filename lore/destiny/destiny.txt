@@ -1,0 +1,401 @@
+Folder PATH listing for volume Sandpit
+Volume serial number is 9C30-5439
+S:\LUXFORGE\RASPUTIN.WIKI\LORE\DESTINY
+¦   destiny.txt
+¦   README.md
+¦   
++---activities
+¦       AltarsOfSummoning.md
+¦       Battlegrounds.md
+¦       ChamberOfReversal.md
+¦       DeepDives.md
+¦       EchoBreach.md
+¦       Expunge.md
+¦       HollowedSpire.md
+¦       ImbaruEngine.md
+¦       Menagerie.md
+¦       Onslaught.md
+¦       Override.md
+¦       README.md
+¦       SalvationProtocol.md
+¦       SeraphHeists.md
+¦       ShatteredRealm.md
+¦       TempleBreach.md
+¦       TheCoil.md
+¦       TombBreach.md
+¦       
++---build
+¦       GoldenAge.md
+¦       README.md
+¦       
++---celestial-domains
+¦       Earth.md
+¦       Europa.md
+¦       Jupiter.md
+¦       Luna.md
+¦       Mars.md
+¦       Mercury.md
+¦       Neptune.md
+¦       README.md
+¦       Saturn.md
+¦       Sol.md
+¦       TheReef.md
+¦       Titan.md
+¦       Uranus.md
+¦       Venus.md
+¦       
++---dungeons
++---episodes
+¦       Echoes.md
+¦       Heresy.md
+¦       Revenant.md
+¦       
++---events
+¦       AgeOfTriumph.md
+¦       AprilUpdate.md
+¦       ArmsWeek.md
+¦       AshAndIron.md
+¦       CalltoArms.md
+¦       ClarionCall.md
+¦       CrimsonDays.md
+¦       DawningD1.md
+¦       EmpyreanFoundation.md
+¦       Epilogue.md
+¦       FactionRally.md
+¦       FestivalOfChampions.md
+¦       FestivalOfTheLost.md
+¦       FInalShapeCountdown.md
+¦       Fishing.md
+¦       GuardianGames.md
+¦       HallOfChampions.md
+¦       HeavyMetal.md
+¦       IntoTheLight.md
+¦       IronBanner.md
+¦       Lootapalooza.md
+¦       MomentsOfTriumph.md
+¦       QueensWrath.md
+¦       README.md
+¦       Reclaim.md
+¦       Revelry.md
+¦       Soltice.md
+¦       SRL.md
+¦       TakenWar.md
+¦       TheAlmighty.md
+¦       TheDawning.md
+¦       TheLie.md
+¦       TheMenargerie.md
+¦       TravelerHealing.md
+¦       TrialsOfOsiris.md
+¦       
++---expansions
+¦       30thAnniversary.md
+¦       BeyondLight.md
+¦       CurseOfOsiris.md
+¦       EdgeOfFate.md
+¦       Forsaken.md
+¦       HouseOfWolves.md
+¦       Lightfall.md
+¦       RedWar.md
+¦       Renegades.md
+¦       RiseOfIron.md
+¦       Shadowkeep.md
+¦       TheDarkBelow.md
+¦       TheFinalShape.md
+¦       TheTakenKing.md
+¦       TheWitchQueen.md
+¦       Warmind.md
+¦       
++---gear-intake
+¦       ClovisBrayArmor.md
+¦       ExoStrangersRifle.md
+¦       FelwintersLie.md
+¦       IkelosWeapons.md
+¦       NezarecsWhisper.md
+¦       OutbreakPerfected.md
+¦       README.md
+¦       RevisionZero.md
+¦       SeraphCarapace.md
+¦       SeventhSeraph.md
+¦       SleeperSimulant.md
+¦       WarmindKhanjali.md
+¦       
++---ghost-fragments
+¦       CelestialBodies.md
+¦       EnemiesThreats.md
+¦       GoldenAgeOrigins.md
+¦       MiscAbstract.md
+¦       RasputinTech.md
+¦       README.md
+¦       VanguardFactions.md
+¦       WeaponsLegends.md
+¦       
++---glyphs
+¦       NodeNames.md
+¦       README.md
+¦       
++---lore-tabs
+¦       GhostsOfTheDeep.md
+¦       Legacy.md
+¦       README.md
+¦       TheAwokenOfTheReef.md
+¦       TheBookOfSorrows.md
+¦       TheBookOfTheForgotten.md
+¦       TheBookOfTheUnseen.md
+¦       TheForsakenPrince.md
+¦       TheSymphony.md
+¦       TheWitchQueen.md
+¦       
++---lorebooks
+¦       ActsOfMercy.md
+¦       AGuardiansIdeals.md
+¦       Aspect.md
+¦       BecomingLegend.md
+¦       BeneathAnEndlessNight.md
+¦       BetweenStolenStars.md
+¦       BookOfTheForgotten.md
+¦       BoundInSorrow.md
+¦       BrayLabRecords.md
+¦       Chirality.md
+¦       CloudStriderLegacies.md
+¦       CloudStridersStridesOfGlory.md
+¦       Companions.md
+¦       Constellations.md
+¦       DuressAndEgress.md
+¦       Dynasty.md
+¦       Empress.md
+¦       EnemiesOfHumanity.md
+¦       EntitiesOfSol.md
+¦       GhostStories.md
+¦       GuardianDirectives.md
+¦       GuardiansAndGhosts.md
+¦       HammerOfProving.md
+¦       ImponentII.md
+¦       Imponentl.md
+¦       InquisitionOfTheDamned.md
+¦       Inspiral.md
+¦       LastDays.md
+¦       LegacyEuropa.md
+¦       LegacyShadowkeep.md
+¦       LegacyShadowsCurse.md
+¦       LegacyShadowsEcho.md
+¦       LegacyShadowsEdge.md
+¦       LegacyShadowsEnd.md
+¦       LegacyShadowsFall.md
+¦       LegacyShadowsGift.md
+¦       LegacyShadowsGrasp.md
+¦       LegacyShadowsHunger.md
+¦       LegacyShadowsLie.md
+¦       LegacyShadowsLight.md
+¦       LegacyShadowsMask.md
+¦       LegacyShadowsMercy.md
+¦       LegacyShadowsPath.md
+¦       LegacyShadowsPride.md
+¦       LegacyShadowsPrison.md
+¦       LegacyShadowsReturn.md
+¦       LegacyShadowsRuin.md
+¦       LegacyShadowsSecrets.md
+¦       LegacyShadowsSong.md
+¦       LegacyShadowsTruth.md
+¦       LegacyShadowsWrath.md
+¦       LegacyShadowY.md
+¦       LegacyShadowZ.md
+¦       LegacysLament.md
+¦       LettersFromEris.md
+¦       LucentTales.md
+¦       Mnemosyne.md
+¦       NeomunaNights.md
+¦       NoLoveLost.md
+¦       OnceUponAForever.md
+¦       OnceUponATimeInTheReef.md
+¦       Osmosis.md
+¦       OurAllies.md
+¦       Polyphony.md
+¦       Quintessence.md
+¦       README.md
+¦       Revelations.md
+¦       Ripples.md
+¦       ShatteredSuns.md
+¦       Sighlines.md
+¦       SolAHistory.md
+¦       TalesOfTheForgottenVol1.md
+¦       TalesOfTheForgottenVol2.md
+¦       TalesOfTheForgottenVol3.md
+¦       TangledWeb.md
+¦       TheBeatenPath.md
+¦       TheBookOfSorrows.md
+¦       TheBookOfTheDead.md
+¦       TheChronicon.md
+¦       TheCryptolithLore.md
+¦       TheDarkBetweenStars.md
+¦       TheDarkFuture.md
+¦       TheDust.md
+¦       TheFinalShapePrelude.md
+¦       TheForsakenPrince.md
+¦       TheHiddenPath.md
+¦       TheLament.md
+¦       TheLastDaysOnKrakenMare.md
+¦       TheLawlessFrontier.md
+¦       TheLiar.md
+¦       TheManTheyCalledCayde.md
+¦       TheManWithNoName.md
+¦       TheMarasenna.md
+¦       TheOnceShipstealer.md
+¦       ThePigeonAndThePhoenix.md
+¦       TheRubicon.md
+¦       TheSingularExegete.md
+¦       TheSundialChronicles.md
+¦       TheUnveilling.md
+¦       TheVanguard.md
+¦       TheVeilContemplations.md
+¦       TheWarlockAunor.md
+¦       TheWitnessOrigins.md
+¦       ToOldFriends.md
+¦       TruthToPower.md
+¦       Unveiled.md
+¦       Unveilling.md
+¦       WarpAndWeft.md
+¦       YourFriendMicah.md
+¦       
++---origins
+¦       Collapse.md
+¦       Felwinter.md
+¦       README.md
+¦       Subminds.md
+¦       WarmindOrigins.md
+¦       
++---other-dimensions
+¦       DreamingCity.md
+¦       TheDistributary.md
+¦       ThroneWorlds.md
+¦       
++---protocols
+¦       ABHORRENT_IMPERATIVE.md
+¦       CARRHAE_WHITE.md
+¦       README.md
+¦       SKYSHOCK.md
+¦       YUGA.md
+¦       
++---raids
++---rasputin
+¦       ethics.md
+¦       items.md
+¦       RasputinLoreThreads.md
+¦       README.md
+¦       systems.md
+¦       timeline.md
+¦       
++---seasons
+¦       SeasonOfArrivals.md
+¦       SeasonOfDawn.md
+¦       SeasonOfDefiance.md
+¦       SeasonOfOpulence.md
+¦       SeasonOfPlunder.md
+¦       SeasonOfReclamation.md
+¦       SeasonOfTheChosen.md
+¦       SeasonOfTheCrucible.md
+¦       SeasonOfTheCurseOfOsiris.md
+¦       SeasonOfTheDeep.md
+¦       SeasonOfTheDrifter.md
+¦       SeasonOfTheFinalShape.md
+¦       SeasonOfTheForge.md
+¦       SeasonOfTheHaunted.md
+¦       SeasonOfTheHunt.md
+¦       SeasonOfTheLawless.md
+¦       SeasonOfTheLost.md
+¦       SeasonOfTheOutlaw.md
+¦       SeasonOfTheRedWar.md
+¦       SeasonOfTheRisen.md
+¦       SeasonOfTheSeraph.md
+¦       SeasonOfTheSplicer.md
+¦       SeasonOfTheUndying.md
+¦       SeasonOfTheWish.md
+¦       SeasonOfTheWitch.md
+¦       SeasonOfTheWorthy.md
+¦       
++---seraph
+¦       AnaBray.md
+¦       Legacy.md
+¦       README.md
+¦       SeasonOfTheSeraph.md
+¦       Voluspa.md
+¦       
++---species
+¦   ¦   Nezarek.md
+¦   ¦   TheGuardian.md
+¦   ¦   
+¦   +---ai
+¦   ¦       Rasputin.md
+¦   ¦       
+¦   +---awoken
+¦   ¦       MaraSov.md
+¦   ¦       TheCrow.md
+¦   ¦       UldrenSov.md
+¦   ¦       Zavala.md
+¦   ¦       
+¦   +---cabal
+¦   ¦       Caityl.md
+¦   ¦       Calus.md
+¦   ¦       Gaul.md
+¦   ¦       
+¦   +---exos
+¦   ¦       Cayde6.md
+¦   ¦       ClovisBray.md
+¦   ¦       ElsieBray.md
+¦   ¦       Felwinter.md
+¦   ¦       Saint14.md
+¦   ¦       TheStranger.md
+¦   ¦       
+¦   +---fallen
+¦   ¦       Eramis.md
+¦   ¦       Sekris.md
+¦   ¦       Varyks.md
+¦   ¦       
+¦   +---hive
+¦   ¦       Crota.md
+¦   ¦       Oryx.md
+¦   ¦       Savathun.md
+¦   ¦       XivuArath.md
+¦   ¦       
+¦   +---humanity
+¦   ¦       AmandaHoliday.md
+¦   ¦       Eris.md
+¦   ¦       IkoraRey.md
+¦   ¦       Lodi.md
+¦   ¦       Osiris.md
+¦   ¦       TheDrifter.md
+¦   ¦       
+¦   +---kryll
+¦   +---the-darkness
+¦   ¦       TheWinnower.md
+¦   ¦       TheWitness.md
+¦   ¦       
+¦   +---the-light
+¦   ¦       Ghost.md
+¦   ¦       Immaru.md
+¦   ¦       Sundance.md
+¦   ¦       TheGardener.md
+¦   ¦       TheTraveller.md
+¦   ¦       
+¦   +---the-nine
+¦   ¦       I.md
+¦   ¦       II.md
+¦   ¦       III.md
+¦   ¦       IV.md
+¦   ¦       IX.md
+¦   ¦       V.md
+¦   ¦       VI.md
+¦   ¦       VII.md
+¦   ¦       VIII.md
+¦   ¦       
+¦   +---unknown
+¦   ¦       Xur.md
+¦   ¦       
+¦   +---vex
+¦   +---worm-gods
+¦           Xol.md
+¦           
++---strikes
++---vessels
+        TheDreadnaught.md
+        TheHaul.md
+        
